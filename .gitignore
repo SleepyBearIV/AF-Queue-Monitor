@@ -1,0 +1,9 @@
+# AF Queue Monitor Release Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+.vscode/
+node_modules/
+dist/
+build/
